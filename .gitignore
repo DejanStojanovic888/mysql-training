@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Environment
+.env
+.env.development
+
+# IDEs and Editors
+.vscode
+.idea

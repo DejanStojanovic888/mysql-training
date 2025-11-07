@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+  <body>
+    <h1>Deyanooo!</h1>
+    <div class="container">
+      <div class="row">
+        <div class="col-8 offset-2">
+          <div class="row mb-5">
+            <form action="/create" method="post">
+              <div class="input-group">
+                <input
+                  type="text"
+                  name="full_name"
+                  placeholder="full_name"
+                  class="form-control"
+                />
+                <input
+                  type="text"
+                  placeholder="email"
+                  name="email"
+                  class="form-control"
+                />
+                <button class="btn btn-primary">Save</button>
+              </div>
+            </form>
+          </div>
+          <div class="row">
+            <% for( let i = 0; i < data.length; i++ ) { %> <%-
+            include('./partials/card', {user: data[i]}) %> <% } %>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
